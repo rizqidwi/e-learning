@@ -8,7 +8,9 @@ deployment:
     - /bin/mkdir -p $STAGE $DEPLOYPATH/paketa $DEPLOYPATH/paketb $DEPLOYPATH/paketc
     - /bin/cp -a $REPO/. $STAGE/
     - /bin/rm -rf $STAGE/.git $STAGE/.cpanel.yml $STAGE/.htaccess $STAGE/application/config/database.php $STAGE/uploads $STAGE/backups $STAGE/application/logs $STAGE/application/cache
+    - /bin/chmod -R u+rwX,go+rX,go-w $STAGE
     - /bin/cp -af $STAGE/. $DEPLOYPATH/paketa/
     - /bin/cp -af $STAGE/. $DEPLOYPATH/paketb/
     - /bin/cp -af $STAGE/. $DEPLOYPATH/paketc/
+    - /bin/chmod 755 $DEPLOYPATH/paketa $DEPLOYPATH/paketb $DEPLOYPATH/paketc
     - /bin/rm -rf $STAGE
