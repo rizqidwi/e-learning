@@ -26,3 +26,4 @@ application/logs/*
 /error_log
 /.well-known/
 /cgi-bin/
+application/config/database.php

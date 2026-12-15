@@ -1,0 +1,8 @@
+---
+deployment:
+  tasks:
+    - export REPO=/home/ashz1687/repositories/e-learning
+    - /bin/mkdir -p /home/ashz1687/public_html/paketa /home/ashz1687/public_html/paketb /home/ashz1687/public_html/paketc
+    - /usr/bin/rsync -av --exclude='.git' --exclude='.cpanel.yml' --exclude='application/config/database.php' --exclude='uploads/' --exclude='backups/' --exclude='application/logs/' --exclude='application/cache/' $REPO/ /home/ashz1687/public_html/paketa/
+    - /usr/bin/rsync -av --exclude='.git' --exclude='.cpanel.yml' --exclude='application/config/database.php' --exclude='uploads/' --exclude='backups/' --exclude='application/logs/' --exclude='application/cache/' $REPO/ /home/ashz1687/public_html/paketb/
+    - /usr/bin/rsync -av --exclude='.git' --exclude='.cpanel.yml' --exclude='application/config/database.php' --exclude='uploads/' --exclude='backups/' --exclude='application/logs/' --exclude='application/cache/' $REPO/ /home/ashz1687/public_html/paketc/
