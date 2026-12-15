@@ -1,0 +1,1450 @@
+{
+  "ids_pengawas": [
+    "1",
+    "2"
+  ],
+  "pengawas": [
+    {
+      "nama_guru": "guru1",
+      "nip": "09876543222221"
+    },
+    {
+      "nama_guru": "guru2",
+      "nip": "09876543222222"
+    }
+  ],
+  "jadwal": {
+    "id_jadwal": "1",
+    "id_tp": "1",
+    "id_smt": "1",
+    "id_bank": "1",
+    "id_jenis": "7",
+    "tgl_mulai": "2024-11-12",
+    "tgl_selesai": "2025-05-13",
+    "durasi_ujian": "2",
+    "pengawas": [
+      {
+        "id_pengawas": "11114",
+        "id_jadwal": "1",
+        "id_tp": "1",
+        "id_smt": "1",
+        "id_ruang": "1",
+        "id_sesi": "4",
+        "id_guru": "1,2"
+      }
+    ],
+    "acak_soal": "1",
+    "acak_opsi": "1",
+    "hasil_tampil": "1",
+    "token": "0",
+    "status": "1",
+    "ulang": "0",
+    "reset_login": "1",
+    "rekap": "1",
+    "jam_ke": "3",
+    "jarak": "1",
+    "bank": {
+      "id_bank": "1",
+      "bank_jenis_id": "0",
+      "bank_kode": "ISLAM",
+      "bank_level": "10",
+      "bank_kelas": [
+        {
+          "kelas_id": "1"
+        },
+        {
+          "kelas_id": "2"
+        },
+        {
+          "kelas_id": "3"
+        },
+        {
+          "kelas_id": "4"
+        },
+        {
+          "kelas_id": "5"
+        },
+        {
+          "kelas_id": "6"
+        },
+        {
+          "kelas_id": "7"
+        },
+        {
+          "kelas_id": "8"
+        },
+        {
+          "kelas_id": "9"
+        },
+        {
+          "kelas_id": "10"
+        },
+        {
+          "kelas_id": null
+        }
+      ],
+      "bank_mapel_id": "2",
+      "bank_jurusan_id": "0",
+      "bank_guru_id": "1",
+      "bank_nama": "",
+      "kkm": "0",
+      "jml_soal": "2",
+      "jml_esai": "20",
+      "tampil_pg": "2",
+      "tampil_esai": "1",
+      "bobot_pg": "20",
+      "bobot_esai": "20",
+      "opsi": "3",
+      "date": "2024-11-11 21:27:56",
+      "status": "1",
+      "soal_agama": "Islam",
+      "id_tp": "1",
+      "id_smt": "1",
+      "deskripsi": null,
+      "jml_kompleks": "1",
+      "tampil_kompleks": "1",
+      "bobot_kompleks": "20",
+      "jml_jodohkan": "2",
+      "tampil_jodohkan": "2",
+      "bobot_jodohkan": "20",
+      "jml_isian": "1",
+      "tampil_isian": "1",
+      "bobot_isian": "20",
+      "status_soal": "1",
+      "mapel": {
+        "id_mapel": "2",
+        "kode": "AGAMA",
+        "nama_mapel": "Pendidikan Agama dan Budi Pekerti"
+      },
+      "guru": {
+        "id_guru": "1",
+        "kode_guru": "A1",
+        "nama_guru": "guru1"
+      }
+    },
+    "jenis": {
+      "id_jenis": "7",
+      "nama_jenis": "Simulasi",
+      "kode_jenis": "SIML"
+    }
+  },
+  "today": "2025-06-14 09:28:03",
+  "sesisiswa": [
+    {
+      "id_sesi_siswa": "1",
+      "siswa_id": "1",
+      "kelas_id": "1",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "1",
+        "nama": "siswa1",
+        "nis": "241001",
+        "nisn": "0202010001",
+        "agama": "Islam"
+      },
+      "peserta": {
+        "id_nomor": "11",
+        "id_siswa": "1",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.001"
+      },
+      "kelas": {
+        "id_kelas": "1",
+        "kode_kelas": "10-A",
+        "nama_kelas": "10-A"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": {
+        "id_bank": "1",
+        "id_cbt_siswa": "1",
+        "id_jadwal": "1",
+        "id_siswa": "1",
+        "lama_ujian": "00:01:06",
+        "mulai": "2024-11-12 02:36:04",
+        "reset_izin": "0",
+        "reset_waktu": "0",
+        "selesai": "2024-11-12 02:37:10",
+        "status": "2",
+        "jadwal": {
+          "id_jadwal": "1",
+          "id_tp": "1",
+          "id_smt": "1",
+          "id_bank": "1",
+          "id_jenis": "7",
+          "tgl_mulai": "2024-11-12",
+          "tgl_selesai": "2025-05-13",
+          "durasi_ujian": "2",
+          "pengawas": null,
+          "acak_soal": "1",
+          "acak_opsi": "1",
+          "hasil_tampil": "1",
+          "token": "0",
+          "status": "1",
+          "ulang": "0",
+          "reset_login": "1",
+          "rekap": "1",
+          "jam_ke": "3",
+          "jarak": "1",
+          "time_create": "2025-05-13 08:57:26"
+        },
+        "durasi": "1 mnt "
+      },
+      "log": {
+        "1": [
+          {
+            "id_log": "1011",
+            "log_time": "2024-11-12 02:36:04",
+            "id_siswa": "1",
+            "id_jadwal": "1",
+            "log_type": "1",
+            "log_desc": "Memulai Ujian",
+            "address": "127.0.0.1",
+            "agent": "Chrome 130.0.0.0",
+            "device": "Windows 10",
+            "reset": "0",
+            "finish_time": null
+          },
+          {
+            "id_log": "1012",
+            "log_time": "2024-11-12 02:37:10",
+            "id_siswa": "1",
+            "id_jadwal": "1",
+            "log_type": "2",
+            "log_desc": "Menyelesaikan Ujian",
+            "address": "127.0.0.1",
+            "agent": "Chrome 130.0.0.0",
+            "device": "Windows 10",
+            "reset": "0",
+            "finish_time": null
+          }
+        ]
+      }
+    },
+    {
+      "id_sesi_siswa": "2",
+      "siswa_id": "2",
+      "kelas_id": "4",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "2",
+        "nama": "siswa2",
+        "nis": "241002",
+        "nisn": "0202010002",
+        "agama": "Kristen"
+      },
+      "peserta": {
+        "id_nomor": "21",
+        "id_siswa": "2",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.021"
+      },
+      "kelas": {
+        "id_kelas": "4",
+        "kode_kelas": "10-E",
+        "nama_kelas": "10-E"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "6",
+      "siswa_id": "6",
+      "kelas_id": "10",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "6",
+        "nama": "siswa6",
+        "nis": "241006",
+        "nisn": "0202010006",
+        "agama": "Islam"
+      },
+      "peserta": {
+        "id_nomor": "61",
+        "id_siswa": "6",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.007"
+      },
+      "kelas": {
+        "id_kelas": "10",
+        "kode_kelas": "10-B",
+        "nama_kelas": "10-B"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": {
+        "id_bank": "1",
+        "id_cbt_siswa": "3",
+        "id_jadwal": "1",
+        "id_siswa": "6",
+        "lama_ujian": "00:01:41",
+        "mulai": "2024-11-12 02:53:04",
+        "reset_izin": "0",
+        "reset_waktu": "0",
+        "selesai": "2024-11-12 02:54:45",
+        "status": "2",
+        "jadwal": {
+          "id_jadwal": "1",
+          "id_tp": "1",
+          "id_smt": "1",
+          "id_bank": "1",
+          "id_jenis": "7",
+          "tgl_mulai": "2024-11-12",
+          "tgl_selesai": "2025-05-13",
+          "durasi_ujian": "2",
+          "pengawas": null,
+          "acak_soal": "1",
+          "acak_opsi": "1",
+          "hasil_tampil": "1",
+          "token": "0",
+          "status": "1",
+          "ulang": "0",
+          "reset_login": "1",
+          "rekap": "1",
+          "jam_ke": "3",
+          "jarak": "1",
+          "time_create": "2025-05-13 08:57:26"
+        },
+        "durasi": "1 mnt "
+      },
+      "log": {
+        "1": [
+          {
+            "id_log": "6011",
+            "log_time": "2024-11-12 02:53:04",
+            "id_siswa": "6",
+            "id_jadwal": "1",
+            "log_type": "1",
+            "log_desc": "Memulai Ujian",
+            "address": "192.168.35.223",
+            "agent": "Chrome 128.0.0.0",
+            "device": "Android",
+            "reset": "0",
+            "finish_time": null
+          },
+          {
+            "id_log": "6012",
+            "log_time": "2024-11-12 02:54:45",
+            "id_siswa": "6",
+            "id_jadwal": "1",
+            "log_type": "2",
+            "log_desc": "Menyelesaikan Ujian",
+            "address": "192.168.35.223",
+            "agent": "Chrome 128.0.0.0",
+            "device": "Android",
+            "reset": "0",
+            "finish_time": null
+          }
+        ]
+      }
+    },
+    {
+      "id_sesi_siswa": "7",
+      "siswa_id": "7",
+      "kelas_id": "10",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "7",
+        "nama": "siswa7",
+        "nis": "241007",
+        "nisn": "0202010007",
+        "agama": "Kristen"
+      },
+      "peserta": {
+        "id_nomor": "71",
+        "id_siswa": "7",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.008"
+      },
+      "kelas": {
+        "id_kelas": "10",
+        "kode_kelas": "10-B",
+        "nama_kelas": "10-B"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "8",
+      "siswa_id": "8",
+      "kelas_id": "10",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "8",
+        "nama": "siswa8",
+        "nis": "241008",
+        "nisn": "0202010008",
+        "agama": "Hindu"
+      },
+      "peserta": {
+        "id_nomor": "81",
+        "id_siswa": "8",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.009"
+      },
+      "kelas": {
+        "id_kelas": "10",
+        "kode_kelas": "10-B",
+        "nama_kelas": "10-B"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "9",
+      "siswa_id": "9",
+      "kelas_id": "10",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "9",
+        "nama": "siswa9",
+        "nis": "241009",
+        "nisn": "0202010009",
+        "agama": "Budha"
+      },
+      "peserta": {
+        "id_nomor": "91",
+        "id_siswa": "9",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.010"
+      },
+      "kelas": {
+        "id_kelas": "10",
+        "kode_kelas": "10-B",
+        "nama_kelas": "10-B"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "10",
+      "siswa_id": "10",
+      "kelas_id": "3",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "10",
+        "nama": "siswa10",
+        "nis": "241010",
+        "nisn": "0202010010",
+        "agama": "Konghucu"
+      },
+      "peserta": {
+        "id_nomor": "101",
+        "id_siswa": "10",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.016"
+      },
+      "kelas": {
+        "id_kelas": "3",
+        "kode_kelas": "10-D",
+        "nama_kelas": "10-D"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "11",
+      "siswa_id": "11",
+      "kelas_id": "3",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "11",
+        "nama": "siswa11",
+        "nis": "241011",
+        "nisn": "0202010011",
+        "agama": "Islam"
+      },
+      "peserta": {
+        "id_nomor": "111",
+        "id_siswa": "11",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.017"
+      },
+      "kelas": {
+        "id_kelas": "3",
+        "kode_kelas": "10-D",
+        "nama_kelas": "10-D"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": {
+        "id_bank": "1",
+        "id_cbt_siswa": "4",
+        "id_jadwal": "1",
+        "id_siswa": "11",
+        "lama_ujian": "00:01:06",
+        "mulai": "2024-11-12 03:02:27",
+        "reset_izin": "0",
+        "reset_waktu": "0",
+        "selesai": "2024-11-12 03:03:33",
+        "status": "2",
+        "jadwal": {
+          "id_jadwal": "1",
+          "id_tp": "1",
+          "id_smt": "1",
+          "id_bank": "1",
+          "id_jenis": "7",
+          "tgl_mulai": "2024-11-12",
+          "tgl_selesai": "2025-05-13",
+          "durasi_ujian": "2",
+          "pengawas": null,
+          "acak_soal": "1",
+          "acak_opsi": "1",
+          "hasil_tampil": "1",
+          "token": "0",
+          "status": "1",
+          "ulang": "0",
+          "reset_login": "1",
+          "rekap": "1",
+          "jam_ke": "3",
+          "jarak": "1",
+          "time_create": "2025-05-13 08:57:26"
+        },
+        "durasi": "1 mnt "
+      },
+      "log": {
+        "1": [
+          {
+            "id_log": "11011",
+            "log_time": "2024-11-12 03:02:27",
+            "id_siswa": "11",
+            "id_jadwal": "1",
+            "log_type": "1",
+            "log_desc": "Memulai Ujian",
+            "address": "192.168.35.159",
+            "agent": "Chrome 130.0.0.0",
+            "device": "Windows 10",
+            "reset": "0",
+            "finish_time": null
+          },
+          {
+            "id_log": "11012",
+            "log_time": "2024-11-12 03:03:33",
+            "id_siswa": "11",
+            "id_jadwal": "1",
+            "log_type": "2",
+            "log_desc": "Menyelesaikan Ujian",
+            "address": "192.168.35.159",
+            "agent": "Chrome 130.0.0.0",
+            "device": "Windows 10",
+            "reset": "0",
+            "finish_time": null
+          }
+        ]
+      }
+    },
+    {
+      "id_sesi_siswa": "12",
+      "siswa_id": "12",
+      "kelas_id": "3",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "12",
+        "nama": "siswa12",
+        "nis": "241012",
+        "nisn": "0202010012",
+        "agama": "Kristen"
+      },
+      "peserta": {
+        "id_nomor": "121",
+        "id_siswa": "12",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.018"
+      },
+      "kelas": {
+        "id_kelas": "3",
+        "kode_kelas": "10-D",
+        "nama_kelas": "10-D"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "13",
+      "siswa_id": "13",
+      "kelas_id": "3",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "13",
+        "nama": "siswa13",
+        "nis": "241013",
+        "nisn": "0202010013",
+        "agama": "Hindu"
+      },
+      "peserta": {
+        "id_nomor": "131",
+        "id_siswa": "13",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.019"
+      },
+      "kelas": {
+        "id_kelas": "3",
+        "kode_kelas": "10-D",
+        "nama_kelas": "10-D"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "14",
+      "siswa_id": "14",
+      "kelas_id": "3",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "14",
+        "nama": "siswa14",
+        "nis": "241014",
+        "nisn": "0202010014",
+        "agama": "Budha"
+      },
+      "peserta": {
+        "id_nomor": "141",
+        "id_siswa": "14",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.020"
+      },
+      "kelas": {
+        "id_kelas": "3",
+        "kode_kelas": "10-D",
+        "nama_kelas": "10-D"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "15",
+      "siswa_id": "15",
+      "kelas_id": "1",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "15",
+        "nama": "siswa15",
+        "nis": "241015",
+        "nisn": "0202010015",
+        "agama": "Konghucu"
+      },
+      "peserta": {
+        "id_nomor": "151",
+        "id_siswa": "15",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.002"
+      },
+      "kelas": {
+        "id_kelas": "1",
+        "kode_kelas": "10-A",
+        "nama_kelas": "10-A"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "16",
+      "siswa_id": "16",
+      "kelas_id": "1",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "16",
+        "nama": "siswa16",
+        "nis": "241016",
+        "nisn": "0202010016",
+        "agama": "Budha"
+      },
+      "peserta": {
+        "id_nomor": "161",
+        "id_siswa": "16",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.003"
+      },
+      "kelas": {
+        "id_kelas": "1",
+        "kode_kelas": "10-A",
+        "nama_kelas": "10-A"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "17",
+      "siswa_id": "17",
+      "kelas_id": "1",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "17",
+        "nama": "siswa17",
+        "nis": "241017",
+        "nisn": "0202010017",
+        "agama": "Kristen"
+      },
+      "peserta": {
+        "id_nomor": "171",
+        "id_siswa": "17",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.004"
+      },
+      "kelas": {
+        "id_kelas": "1",
+        "kode_kelas": "10-A",
+        "nama_kelas": "10-A"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "18",
+      "siswa_id": "18",
+      "kelas_id": "1",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "18",
+        "nama": "siswa18",
+        "nis": "241018",
+        "nisn": "0202010018",
+        "agama": "Hindu"
+      },
+      "peserta": {
+        "id_nomor": "181",
+        "id_siswa": "18",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.005"
+      },
+      "kelas": {
+        "id_kelas": "1",
+        "kode_kelas": "10-A",
+        "nama_kelas": "10-A"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "19",
+      "siswa_id": "19",
+      "kelas_id": "2",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "19",
+        "nama": "siswa19",
+        "nis": "241019",
+        "nisn": "0202010019",
+        "agama": "Budha"
+      },
+      "peserta": {
+        "id_nomor": "191",
+        "id_siswa": "19",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.011"
+      },
+      "kelas": {
+        "id_kelas": "2",
+        "kode_kelas": "10-C",
+        "nama_kelas": "10-C"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "20",
+      "siswa_id": "20",
+      "kelas_id": "4",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "20",
+        "nama": "siswa20",
+        "nis": "241020",
+        "nisn": "0202010020",
+        "agama": "Konghucu"
+      },
+      "peserta": {
+        "id_nomor": "201",
+        "id_siswa": "20",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.022"
+      },
+      "kelas": {
+        "id_kelas": "4",
+        "kode_kelas": "10-E",
+        "nama_kelas": "10-E"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "21",
+      "siswa_id": "21",
+      "kelas_id": "4",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "21",
+        "nama": "siswa21",
+        "nis": "241021",
+        "nisn": "0202010021",
+        "agama": "Islam"
+      },
+      "peserta": {
+        "id_nomor": "211",
+        "id_siswa": "21",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.023"
+      },
+      "kelas": {
+        "id_kelas": "4",
+        "kode_kelas": "10-E",
+        "nama_kelas": "10-E"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": {
+        "id_bank": "1",
+        "id_cbt_siswa": "5",
+        "id_jadwal": "1",
+        "id_siswa": "21",
+        "lama_ujian": "00:00:44",
+        "mulai": "2024-11-12 04:18:02",
+        "reset_izin": "0",
+        "reset_waktu": "0",
+        "selesai": "2024-11-12 04:19:19",
+        "status": "2",
+        "jadwal": {
+          "id_jadwal": "1",
+          "id_tp": "1",
+          "id_smt": "1",
+          "id_bank": "1",
+          "id_jenis": "7",
+          "tgl_mulai": "2024-11-12",
+          "tgl_selesai": "2025-05-13",
+          "durasi_ujian": "2",
+          "pengawas": null,
+          "acak_soal": "1",
+          "acak_opsi": "1",
+          "hasil_tampil": "1",
+          "token": "0",
+          "status": "1",
+          "ulang": "0",
+          "reset_login": "1",
+          "rekap": "1",
+          "jam_ke": "3",
+          "jarak": "1",
+          "time_create": "2025-05-13 08:57:26"
+        },
+        "durasi": "44 dtk"
+      },
+      "log": {
+        "1": [
+          {
+            "id_log": "21011",
+            "log_time": "2024-11-12 04:18:02",
+            "id_siswa": "21",
+            "id_jadwal": "1",
+            "log_type": "1",
+            "log_desc": "Memulai Ujian",
+            "address": "192.168.35.223",
+            "agent": "Chrome 128.0.0.0",
+            "device": "Android",
+            "reset": "0",
+            "finish_time": null
+          },
+          {
+            "id_log": "21012",
+            "log_time": "2024-11-12 04:19:19",
+            "id_siswa": "21",
+            "id_jadwal": "1",
+            "log_type": "2",
+            "log_desc": "Menyelesaikan Ujian",
+            "address": "192.168.35.223",
+            "agent": "Chrome 128.0.0.0",
+            "device": "Android",
+            "reset": "0",
+            "finish_time": null
+          }
+        ]
+      }
+    },
+    {
+      "id_sesi_siswa": "22",
+      "siswa_id": "22",
+      "kelas_id": "4",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "22",
+        "nama": "siswa22",
+        "nis": "241022",
+        "nisn": "0202010022",
+        "agama": "Budha"
+      },
+      "peserta": {
+        "id_nomor": "221",
+        "id_siswa": "22",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.024"
+      },
+      "kelas": {
+        "id_kelas": "4",
+        "kode_kelas": "10-E",
+        "nama_kelas": "10-E"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "23",
+      "siswa_id": "23",
+      "kelas_id": "4",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "23",
+        "nama": "siswa23",
+        "nis": "241023",
+        "nisn": "0202010023",
+        "agama": "Hindu"
+      },
+      "peserta": {
+        "id_nomor": "231",
+        "id_siswa": "23",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.025"
+      },
+      "kelas": {
+        "id_kelas": "4",
+        "kode_kelas": "10-E",
+        "nama_kelas": "10-E"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "24",
+      "siswa_id": "24",
+      "kelas_id": "2",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "24",
+        "nama": "siswa24",
+        "nis": "241024",
+        "nisn": "0202010024",
+        "agama": "Hindu"
+      },
+      "peserta": {
+        "id_nomor": "241",
+        "id_siswa": "24",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.012"
+      },
+      "kelas": {
+        "id_kelas": "2",
+        "kode_kelas": "10-C",
+        "nama_kelas": "10-C"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "25",
+      "siswa_id": "25",
+      "kelas_id": "2",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "25",
+        "nama": "siswa25",
+        "nis": "241025",
+        "nisn": "0202010025",
+        "agama": "Konghucu"
+      },
+      "peserta": {
+        "id_nomor": "251",
+        "id_siswa": "25",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.013"
+      },
+      "kelas": {
+        "id_kelas": "2",
+        "kode_kelas": "10-C",
+        "nama_kelas": "10-C"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "26",
+      "siswa_id": "26",
+      "kelas_id": "2",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "26",
+        "nama": "siswa26",
+        "nis": "241026",
+        "nisn": "0202010026",
+        "agama": "Islam"
+      },
+      "peserta": {
+        "id_nomor": "261",
+        "id_siswa": "26",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.014"
+      },
+      "kelas": {
+        "id_kelas": "2",
+        "kode_kelas": "10-C",
+        "nama_kelas": "10-C"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": {
+        "id_bank": "1",
+        "id_cbt_siswa": "6",
+        "id_jadwal": "1",
+        "id_siswa": "26",
+        "lama_ujian": "00:01:12",
+        "mulai": "2024-11-12 04:39:09",
+        "reset_izin": "0",
+        "reset_waktu": "0",
+        "selesai": "2024-11-12 04:40:21",
+        "status": "2",
+        "jadwal": {
+          "id_jadwal": "1",
+          "id_tp": "1",
+          "id_smt": "1",
+          "id_bank": "1",
+          "id_jenis": "7",
+          "tgl_mulai": "2024-11-12",
+          "tgl_selesai": "2025-05-13",
+          "durasi_ujian": "2",
+          "pengawas": null,
+          "acak_soal": "1",
+          "acak_opsi": "1",
+          "hasil_tampil": "1",
+          "token": "0",
+          "status": "1",
+          "ulang": "0",
+          "reset_login": "1",
+          "rekap": "1",
+          "jam_ke": "3",
+          "jarak": "1",
+          "time_create": "2025-05-13 08:57:26"
+        },
+        "durasi": "1 mnt "
+      },
+      "log": {
+        "1": [
+          {
+            "id_log": "26011",
+            "log_time": "2024-11-12 04:39:09",
+            "id_siswa": "26",
+            "id_jadwal": "1",
+            "log_type": "1",
+            "log_desc": "Memulai Ujian",
+            "address": "192.168.35.223",
+            "agent": "Chrome 128.0.0.0",
+            "device": "Android",
+            "reset": "0",
+            "finish_time": null
+          },
+          {
+            "id_log": "26012",
+            "log_time": "2024-11-12 04:40:21",
+            "id_siswa": "26",
+            "id_jadwal": "1",
+            "log_type": "2",
+            "log_desc": "Menyelesaikan Ujian",
+            "address": "192.168.35.223",
+            "agent": "Chrome 128.0.0.0",
+            "device": "Android",
+            "reset": "0",
+            "finish_time": null
+          }
+        ]
+      }
+    },
+    {
+      "id_sesi_siswa": "27",
+      "siswa_id": "27",
+      "kelas_id": "2",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "27",
+        "nama": "siswa27",
+        "nis": "241027",
+        "nisn": "0202010027",
+        "agama": "Kristen"
+      },
+      "peserta": {
+        "id_nomor": "271",
+        "id_siswa": "27",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.015"
+      },
+      "kelas": {
+        "id_kelas": "2",
+        "kode_kelas": "10-C",
+        "nama_kelas": "10-C"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    },
+    {
+      "id_sesi_siswa": "50",
+      "siswa_id": "50",
+      "kelas_id": "10",
+      "ruang_id": "1",
+      "sesi_id": "4",
+      "tp_id": "1",
+      "smt_id": "1",
+      "siswa": {
+        "id_siswa": "50",
+        "nama": "siswa50",
+        "nis": "241050",
+        "nisn": "0202010050",
+        "agama": "Konghucu"
+      },
+      "peserta": {
+        "id_nomor": "501",
+        "id_siswa": "50",
+        "id_tp": "1",
+        "id_smt": "1",
+        "nomor_peserta": "2425.10.006"
+      },
+      "kelas": {
+        "id_kelas": "10",
+        "kode_kelas": "10-B",
+        "nama_kelas": "10-B"
+      },
+      "ruang": {
+        "id_ruang": "1",
+        "kode_ruang": "R1",
+        "nama_ruang": "Ruang 1"
+      },
+      "sesi": {
+        "id_sesi": "4",
+        "kode_sesi": "Simulasi",
+        "nama_sesi": "Simulasi"
+      },
+      "cbtsiswa": null,
+      "log": []
+    }
+  ],
+  "is_empty": false
+}

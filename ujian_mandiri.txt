@@ -1,0 +1,6 @@
+1. jenis ujian PH tidak bisa dihapus dan tidak bisa diubah.
+2. menu atur jadwal ada tambahan pilihan ujian mandiri dengan opsi:
+    - waktu mulai
+    - waktu akhir
+    - dropdown ujian kelas dan umum
+    - ruangan tidak ditentukan
