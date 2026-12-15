@@ -1,8 +1,14 @@
 ---
 deployment:
   tasks:
+    - export REPO=/home/ashz1687/repositories/e-learning
     - export DEPLOYPATH=/home/ashz1687/public_html
-    - /bin/mkdir -p $DEPLOYPATH/paketa $DEPLOYPATH/paketb $DEPLOYPATH/paketc
-    - /usr/bin/rsync -av --exclude=.git --exclude=.cpanel.yml --exclude=application/config/database.php --exclude=uploads/ --exclude=backups/ --exclude=application/logs/ --exclude=application/cache/ /home/ashz1687/repositories/e-learning/ $DEPLOYPATH/paketa/
-    - /usr/bin/rsync -av --exclude=.git --exclude=.cpanel.yml --exclude=application/config/database.php --exclude=uploads/ --exclude=backups/ --exclude=application/logs/ --exclude=application/cache/ /home/ashz1687/repositories/e-learning/ $DEPLOYPATH/paketb/
-    - /usr/bin/rsync -av --exclude=.git --exclude=.cpanel.yml --exclude=application/config/database.php --exclude=uploads/ --exclude=backups/ --exclude=application/logs/ --exclude=application/cache/ /home/ashz1687/repositories/e-learning/ $DEPLOYPATH/paketc/
+    - export STAGE=/home/ashz1687/tmp/deploy_elearning
+    - /bin/rm -rf $STAGE
+    - /bin/mkdir -p $STAGE $DEPLOYPATH/paketa $DEPLOYPATH/paketb $DEPLOYPATH/paketc
+    - /bin/cp -a $REPO/. $STAGE/
+    - /bin/rm -rf $STAGE/.git $STAGE/.cpanel.yml $STAGE/application/config/database.php $STAGE/uploads $STAGE/backups $STAGE/application/logs $STAGE/application/cache
+    - /bin/cp -af $STAGE/. $DEPLOYPATH/paketa/
+    - /bin/cp -af $STAGE/. $DEPLOYPATH/paketb/
+    - /bin/cp -af $STAGE/. $DEPLOYPATH/paketc/
+    - /bin/rm -rf $STAGE
