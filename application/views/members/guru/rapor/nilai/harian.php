@@ -675,7 +675,7 @@
             onchange: function (instance, cell, col, row, value, label) {
                 //var cellName = jexcel.getColumnNameFromId([col,row]);
                 var d = [];
-                if (col === 10) {
+                if (col === 10 || (col >= 2 && col <= 9)) {
                     d = [];
                     for (let i = 2; i < 10; i++) {
                         var values1 = $(`td[data-x="${i}"][data-y="${row}"]`).text();
@@ -684,7 +684,7 @@
                     $(`td[data-x="13"][data-y="${row}"]`).text(setDeskPengetahuan(d));
                 }
 
-                if (col === 22) {
+                if (col === 22 || (col >= 14 && col <= 21)) {
                     d = [];
                     for (let i = 14; i < 22; i++) {
                         var values2 = $(`td[data-x="${i}"][data-y="${row}"]`).text();
