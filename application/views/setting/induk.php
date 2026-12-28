@@ -202,24 +202,8 @@
     function ellipsisText(text) {
         if (text == null) {
             return '';
-        } else {
-            var splitted = text.split(',');
-            if (splitted.length > 2) {
-                var s1 = splitted[0];
-                var s2 = splitted[1];
-                //return s1.split('dan')[0] + ',' + s2.split('dan')[0];
-
-                var limit = 30;
-                var len = s2.length;
-                if (len >= limit) {
-                    s2 = s2.substring(0, limit) + '...';
-                }
-                return s1 + ',' + s2;
-            } else {
-                //return text.split('dan')[0];
-                return text;
-            }
         }
+        return text;
     }
 
     function inArray(val, array) {

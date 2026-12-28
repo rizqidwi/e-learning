@@ -353,30 +353,8 @@ $satuan = [
     function ellipsisText(text) {
         if (text == null) {
             return '';
-        } else {
-            var limit = 300;
-            if (text.length > limit) {
-                return text.substring(0, limit) + '...';
-            } else {
-                return text;
-            }
-            /*
-            var splitted = text.split(',');
-            if (splitted.length > 2) {
-                var s1 = splitted[0];
-                var s2 = splitted[1];
-
-                var limit = 50;
-                var len = s2.length;
-                if (len >= limit) {
-                    s2 = s2.substring(0, limit) + '...';
-                }
-                return s1 + ',' + s2;
-            } else {
-                return text;
-            }
-            */
         }
+        return text;
     }
 
     function createPageInfo() {
