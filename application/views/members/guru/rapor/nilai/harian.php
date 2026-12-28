@@ -285,13 +285,15 @@
     });
 
     function inRange(n, start, end) {
-        return n >= start && n <= end;
+        if (n == null || String(n).trim() === '') return false;
+        var num = Number(n);
+        return !isNaN(num) && num >= start && num <= end;
     }
 
     function sortByNilai(arr, key) {
         return arr.sort(function (a, b) {
-            var x = a[key];
-            var y = b[key];
+            var x = Number(a[key]);
+            var y = Number(b[key]);
             return ((x > y) ? -1 : ((x < y) ? 1 : 0));
         });
     }
@@ -443,29 +445,26 @@
         }
         cols = sortByNilai(cols, 'nilai');
         cols = $.grep(cols, function (n, i) {
-            return (n != null && n.nilai !== '');
+            return (n != null && n.nilai != null && String(n.nilai).trim() !== '' && Number(n.nilai) > 0);
         });
         //console.log('grepped', cols);
 
         var result = cols.length > 0 ? 'Memiliki kemampuan' : '';
         if (cols.length > 0) {
-            var count = cols.length > 2 ? 2 : cols.length;
-            for (let i = 0; i < count; i++) {
-                if (cols[i].nilai != null && cols[i].nilai !== '' && cols[i].nilai > 0) {
-                    if (i === 0) {
-                        if (cols[i + 1] != null) {
-                            result += preCalcPeng(null, cols[i].nilai, cols[i + 1].nilai, i, cols[i].pos);
-                        } else {
-                            result += preCalcPeng(null, cols[i].nilai, null, i, cols[i].pos);
-                        }
-                    } else if (i === cols.length - 1) {
-                        if (cols[i - 1] != null) {
-                            result += preCalcPeng(cols[i - 1].nilai, cols[i].nilai, null, i, cols[i].pos);
-                        }
+            for (let i = 0; i < cols.length; i++) {
+                if (i === 0) {
+                    if (cols[i + 1] != null) {
+                        result += preCalcPeng(null, cols[i].nilai, cols[i + 1].nilai, i, cols[i].pos);
                     } else {
-                        if (cols[i - 1] != null && cols[i + 1] != null) {
-                            result += preCalcPeng(cols[i - 1].nilai, cols[i].nilai, cols[i + 1].nilai, i, cols[i].pos);
-                        }
+                        result += preCalcPeng(null, cols[i].nilai, null, i, cols[i].pos);
+                    }
+                } else if (i === cols.length - 1) {
+                    if (cols[i - 1] != null) {
+                        result += preCalcPeng(cols[i - 1].nilai, cols[i].nilai, null, i, cols[i].pos);
+                    }
+                } else {
+                    if (cols[i - 1] != null && cols[i + 1] != null) {
+                        result += preCalcPeng(cols[i - 1].nilai, cols[i].nilai, cols[i + 1].nilai, i, cols[i].pos);
                     }
                 }
             }
